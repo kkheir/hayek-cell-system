@@ -1,0 +1,38 @@
+nohup: ignoring input
+
+> accounts-dashboard@1.0.0 dev
+> concurrently -k "npm:dev:renderer" "npm:dev:electron"
+
+[dev:renderer] 
+[dev:renderer] > accounts-dashboard@1.0.0 dev:renderer
+[dev:renderer] > vite
+[dev:renderer] 
+[dev:electron] 
+[dev:electron] > accounts-dashboard@1.0.0 dev:electron
+[dev:electron] > wait-on tcp:5173 && cross-env VITE_DEV_SERVER_URL=http://localhost:5173 electron .
+[dev:electron] 
+[dev:renderer] Port 5173 is in use, trying another one...
+[dev:renderer] 
+[dev:renderer]   [32m[1mVITE[22m v5.4.20[39m  [2mready in [0m[1m315[22m[2m[0m ms[22m
+[dev:renderer] 
+[dev:renderer]   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5174[22m/[39m
+[dev:renderer] [2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[dev:electron] 
+[dev:electron] Database initialized successfully
+[dev:electron] Preload script path: C:\bitbucket\hayek-cell-system\electron\preload.js
+[dev:electron] Electron window created successfully
+[dev:electron] isDev: true devUrl: http://localhost:5173
+[dev:electron] Loading dev URL: http://localhost:5173
+[dev:electron] [42456:1013/021509.484:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[dev:electron] [42456:1013/021509.484:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[dev:electron] [42456:1013/021509.484:ERROR:cache_util_win.cc(20)] Unable to move the cache: Access is denied. (0x5)
+[dev:electron] [42456:1013/021509.500:ERROR:disk_cache.cc(208)] Unable to create cache
+[dev:electron] [42456:1013/021509.500:ERROR:gpu_disk_cache.cc(711)] Gpu Cache Creation failed: -2
+[dev:electron] [42456:1013/021509.500:ERROR:disk_cache.cc(208)] Unable to create cache
+[dev:electron] [42456:1013/021509.500:ERROR:gpu_disk_cache.cc(711)] Gpu Cache Creation failed: -2
+[dev:electron] [42456:1013/021509.500:ERROR:disk_cache.cc(208)] Unable to create cache
+[dev:electron] [42456:1013/021509.500:ERROR:gpu_disk_cache.cc(711)] Gpu Cache Creation failed: -2
+[dev:electron] URL loaded successfully
+[dev:electron] ^Cnpm run dev:electron exited with code 3221225786
+--> Sending SIGTERM to other processes..
+[dev:renderer] npm run dev:renderer exited with code 3221225786

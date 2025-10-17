@@ -1,0 +1,7 @@
+node_modules
+/dist
+/*.db
+/accounts-dashboard.db
+/out
+.DS_Store
+dist-electron
